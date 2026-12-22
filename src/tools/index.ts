@@ -38,6 +38,7 @@ import { deleteItems, editItems } from "./edit-items.js";
 import { activateTrialCourse, decideAccessRequest, listAccessRequests } from "./enrollment.js";
 import { deleteExam, deleteScenario, getExam, getScenario, updateExam, updateScenario } from "./evaluation-admin.js";
 import { addExamQuestions, addScenarioCriteria, createExam, createScenario } from "./evaluations.js";
+import { deleteExpense, listExpenses, saveExpense } from "./expenses.js";
 import { getForumTopic, listForumTopics, replyForum, saveForumTopic } from "./forum.js";
 import { getGame, saveGame } from "./games.js";
 import { getGroupPricing, setGroupPricing } from "./group-pricing.js";
@@ -167,5 +168,8 @@ export const TOOLS = [
 	deleteOffer,
 	listSales,
 	salesFunnel,
-	groupSales
+	groupSales,
+	listExpenses,
+	saveExpense,
+	deleteExpense
 ] as unknown as readonly Tool[];

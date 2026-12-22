@@ -28,7 +28,8 @@ describe("catálogo de herramientas", () => {
 			"delete_collection",
 			"remove_member",
 			"delete_offer",
-			"delete_chat"
+			"delete_chat",
+			"delete_expense"
 		];
 		for (const name of names) {
 			const tool = TOOLS.find((item) => item.name === name);

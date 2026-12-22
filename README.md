@@ -4,7 +4,7 @@ Paquete de npm (servidor MCP por stdio) que conecta asistentes de IA (Claude, Ch
 
 ## Herramientas
 
-El asistente puede hacer todo lo que un profesor o administrador hace en las pantallas de gestión de Guías Clave, con los mismos permisos (107 herramientas). Es solo para profesores, organizaciones y administradores de aula: una cuenta de estudiante no puede usarlo. Las acciones que borran piden `confirm: true` y el asistente debe confirmar antes con la persona.
+El asistente puede hacer todo lo que un profesor o administrador hace en las pantallas de gestión de Guías Clave, con los mismos permisos (110 herramientas). Es solo para profesores, organizaciones y administradores de aula: una cuenta de estudiante no puede usarlo. Las acciones que borran piden `confirm: true` y el asistente debe confirmar antes con la persona.
 
 | Área             | Herramientas                                                                                                                                   | Nivel                                                  |
 | ---------------- | ---------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------ |
@@ -33,6 +33,7 @@ El asistente puede hacer todo lo que un profesor o administrador hace en las pan
 | Ofertas          | `list_offers`, `create_offer`, `update_offer`, `set_offer_active`, `delete_offer`                                                              | administrador del aula                                 |
 | Precio por grupo | `get_group_pricing`, `set_group_pricing`                                                                                                       | equipo (administrador o profesor con acceso al curso) |
 | Ventas           | `sales_summary`, `list_sales`, `sales_funnel`, `group_sales`                                                                                   | administrador del aula                                 |
+| Gastos           | `list_expenses`, `save_expense` (registrar o editar), `delete_expense`                                                                         | administrador o profesor con permiso «comercio»        |
 
 **Permisos de edición de contenido:** igual que en la plataforma (`can_edit_course`): quien creó el curso, el administrador del aula donde está vinculado o un profesor con acceso a él. Borrar o transferir un curso es solo de quien lo creó.
 

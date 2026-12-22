@@ -47,7 +47,10 @@ export const ENUMS = {
 	visibility: ["publico", "publico_pago", "aula"],
 	moduleKind: ["lecciones", "video"],
 	sessionFormat: ["lectura", "presentacion", "actividad"],
-	reviewMode: ["resultado", "explicaciones", "completa"]
+	reviewMode: ["resultado", "explicaciones", "completa"],
+	expenseCategory: ["publicidad", "tecnologia", "contenido", "nomina", "servicios", "impuestos", "bancarios", "otros"],
+	expenseMethod: ["transferencia", "tarjeta", "billetera", "efectivo", "otro"],
+	expenseStatus: ["pagado", "pendiente"]
 } as const;
 
 /** Moneda por defecto de los importes; se cambia con CHISPA_CURRENCY. */
